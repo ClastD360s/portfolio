@@ -1,0 +1,55 @@
+:root{
+  --bg:#0f0f10;
+  --card:#121214;
+  --muted:#bdbdbd;
+  --accent:#ff5a5f; /* change to your brand color */
+  --white:#ffffff;
+  --max-w:1100px;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:var(--bg);color:var(--white)}
+.container{max-width:var(--max-w);margin:0 auto;padding:20px}
+
+/* HEADER */
+.site-header{background:transparent;position:sticky;top:0;z-index:40}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:700;letter-spacing:1px}
+.main-nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
+.main-nav a.active, .main-nav a:hover{color:var(--white)}
+
+/* HERO */
+.hero{padding:60px 0}
+.hero-inner{display:flex;gap:40px;align-items:center}
+.hero-text{flex:1}
+.hero-text h1{font-size:40px;margin:0 0 8px}
+.subtitle{color:var(--muted);margin-bottom:18px}
+.btn-play{background:var(--accent);color:#fff;border:none;padding:12px 20px;border-radius:4px;font-weight:700;cursor:pointer}
+.hero-art{width:320px;height:200px;display:flex;align-items:center;justify-content:center}
+.art-placeholder{background:linear-gradient(135deg,#222,#171717);width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:var(--muted)}
+
+/* MUSIC SECTION */
+.music-section{padding:30px 0}
+.music-grid{display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap}
+.player-column{flex:1 1 520px;background:var(--card);padding:16px;border-radius:8px}
+.playlist-column{width:360px;background:var(--card);padding:16px;border-radius:8px}
+.sc-player-wrap{width:100%;height:166px;margin-bottom:12px}
+
+/* controls */
+.player-controls{display:flex;gap:12px}
+.control-btn{background:#1b1b1c;color:var(--white);border:1px solid #2a2a2b;padding:10px 16px;border-radius:6px;cursor:pointer}
+
+/* track list */
+.track-list{list-style:none;padding:0;margin:12px 0 0;max-height:320px;overflow:auto}
+.track-list li{padding:8px 10px;border-radius:6px;margin-bottom:6px;cursor:pointer;background:transparent;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+.track-list li:hover{background:#141416;color:var(--white)}
+.track-list li.active{background:linear-gradient(90deg,var(--accent),#b84747);color:white}
+
+/* smaller screens */
+@media (max-width:900px){
+  .music-grid{flex-direction:column}
+  .playlist-column{width:100%}
+}
+.section-simple{padding:40px 0;color:var(--muted)}
+.site-footer{padding:24px 0;text-align:center;color:var(--muted)}

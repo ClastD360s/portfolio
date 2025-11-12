@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mi Portafolio — Música</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">INGENIERO MULTIMEDIA</div>
+      <nav class="main-nav">
+        <a href="#home">HOME</a>
+        <a href="#skills">SKILLS</a>
+        <a href="#musica" class="active">MÚSICA</a>
+        <a href="#contacto">CONTACTO</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>INGENIERO MULTIMEDIA</h1>
+          <p class="subtitle">MÚSICA · VIDEO · FOTOS</p>
+          <button id="bigPlay" class="btn-play">PLAY ▶</button>
+        </div>
+        <div class="hero-art">
+          <!-- Optional artwork / image -->
+          <div class="art-placeholder">PORTFOLIO MOCKUP</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Music section (main requirement) -->
+    <section id="musica" class="music-section">
+      <div class="container">
+        <h2>MÚSICA</h2>
+        <div class="music-grid">
+          <!-- Left: player -->
+          <div class="player-column">
+            <!-- SoundCloud iframe (replace PLAYLIST_URL below in the iframe src in JS) -->
+            <div id="sc-player-wrap" class="sc-player-wrap">
+              <!-- iframe will be injected here by JS for easier dynamic URL substitution -->
+            </div>
+
+            <div class="player-controls">
+              <button id="prevBtn" class="control-btn">⏮</button>
+              <button id="playBtn" class="control-btn">⏯</button>
+              <button id="nextBtn" class="control-btn">⏭</button>
+            </div>
+          </div>
+
+          <!-- Right: track list -->
+          <aside class="playlist-column">
+            <h3>TRACKLIST</h3>
+            <ul id="trackList" class="track-list">
+              <!-- tracks will be populated by JS -->
+            </ul>
+            <p class="notes">Haz click en una pista para reproducirla.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- other sections for mockup (projects / contact placeholders) -->
+    <section id="skills" class="section-simple">
+      <div class="container"><h2>SKILLS</h2><p>Diseño, audio, desarrollo web...</p></div>
+    </section>
+
+    <section id="contacto" class="section-simple">
+      <div class="container"><h2>CONTACTO</h2><p>email@tudominio.com</p></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> Tu Nombre</div>
+  </footer>
+
+  <!-- SoundCloud Widget API -->
+  <script src="https://w.soundcloud.com/player/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
